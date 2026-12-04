@@ -571,3 +571,5 @@ $resultado = $conexion->query($sql);
 </body>
 </html>
 <?php $conexion->close(); ?>
+
+<!--REVISADO-->
