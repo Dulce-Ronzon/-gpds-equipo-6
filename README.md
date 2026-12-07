@@ -6,7 +6,7 @@
 * Dulce Dayana Ronzón Beltrán 
 * Angel Zaith Arriola Montalvo
 * Guemes Mosqueda Raul
-* Alan Benjamin Crisanto Diaz
+* Alan Benjamin Crisanto Diazz
 
 
 ## Problemática
